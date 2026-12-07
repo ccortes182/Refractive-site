@@ -194,8 +194,9 @@
 
 @media (max-width: 600px) {
   .cs__hero { display: flex; flex-direction: column; }
-  .cs__hero .ba { order: 2; margin-top: var(--space-md); aspect-ratio: 4 / 5; }
-  .cs__hero .ba img { object-position: left top; }
+  /* Phone screenshots (m-hero-*.jpg, 731x1300) swap in via <picture> */
+  .cs__hero .ba { order: 2; margin-top: var(--space-md); aspect-ratio: 731 / 1300; width: min(100%, 380px); margin-inline: auto; }
+  .cs__hero .ba img { object-position: center top; }
   .ba__tag { top: 10px; padding: 6px 10px; font-size: 0.6rem; letter-spacing: 0.04em; }
   .ba__tag--before { left: 10px; }
   .ba__tag--after { right: 10px; }
