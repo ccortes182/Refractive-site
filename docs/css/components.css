@@ -276,6 +276,12 @@
   outline-offset: 2px;
 }
 
+/* Card that links to a case study (anchor instead of div) */
+.brand-card--link {
+  display: block;
+  color: inherit;
+}
+
 .brand-card__stat-number {
   font-family: var(--font-display);
   font-size: var(--text-xl);
